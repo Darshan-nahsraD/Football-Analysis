@@ -1,0 +1,8 @@
+ultralytics>=8.2
+supervision>=0.25,<0.28   # ByteTrack is deprecated in 0.28 and removed in 0.30
+opencv-python
+numpy
+pandas
+scikit-learn
+matplotlib
+gdown
